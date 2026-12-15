@@ -1,0 +1,17 @@
+data,descricao,cliente,tipo,categoria,valor,quitado
+2026-12-07,Venda balcão — cadernos,Cliente balcão,entrada,Vendas,"184,50",sim
+2026-12-07,Encomenda escola,Colégio Horizonte,entrada,Vendas,"1.250,00",sim
+2026-12-07,Fornecedor de papel,,saida,Mercadoria,"640,00",sim
+2026-12-08,Venda balcão — canetas,Cliente balcão,entrada,Vendas,"92,30",sim
+2026-12-08,Impressões e cópias,Escritório Prado,entrada,Serviços,"340,00",nao
+2026-12-08,Aluguel da loja,,saida,Aluguel,"1.500,00",sim
+2026-12-09,Venda balcão — mochilas,Cliente balcão,entrada,Vendas,"459,90",sim
+2026-12-09,Conta de luz,,saida,Utilidades,"312,40",sim
+2026-12-10,Encomenda escritório,Escritório Prado,entrada,Vendas,"782,00",nao
+2026-12-10,Venda balcão — agendas,Cliente balcão,entrada,Vendas,"267,80",sim
+2026-12-10,Frete de mercadoria,,saida,Mercadoria,"185,00",nao
+2026-12-11,Venda balcão — papelaria fina,Cliente balcão,entrada,Vendas,"311,20",sim
+2026-12-11,Manutenção da impressora,,saida,Serviços,"220,00",sim
+2026-12-12,Encomenda formatura,Colégio Horizonte,entrada,Vendas,"960,00",nao
+2026-12-12,Venda balcão — sábado,Cliente balcão,entrada,Vendas,"412,60",sim
+2026-12-12,Impostos do mês,,saida,Impostos,"287,50",nao
