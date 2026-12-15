@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="820" height="360" fill="#fdf6e3"/>
+<text x="410" y="30" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#4a3721">Livro-caixa — fluxo diário da demo (07–12/12/2026)</text>
+<line x1="60" y1="300" x2="780" y2="300" stroke="#8a6d3b" stroke-width="2"/>
+<rect x="74" y="61" width="34" height="239" fill="#2e7d4f"/>
+<rect x="112" y="194" width="34" height="106" fill="#b03a2e"/>
+<text x="120" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#4a3721">07/12</text>
+<text x="91" y="55" text-anchor="middle" font-family="monospace" font-size="11" fill="#2e7d4f">R$ 1.434,50</text>
+<text x="129" y="188" text-anchor="middle" font-family="monospace" font-size="11" fill="#b03a2e">R$ 640,00</text>
+<rect x="194" y="228" width="34" height="72" fill="#2e7d4f"/>
+<rect x="232" y="50" width="34" height="250" fill="#b03a2e"/>
+<text x="240" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#4a3721">08/12</text>
+<text x="211" y="222" text-anchor="middle" font-family="monospace" font-size="11" fill="#2e7d4f">R$ 432,30</text>
+<text x="249" y="44" text-anchor="middle" font-family="monospace" font-size="11" fill="#b03a2e">R$ 1.500,00</text>
+<rect x="314" y="224" width="34" height="76" fill="#2e7d4f"/>
+<rect x="352" y="248" width="34" height="52" fill="#b03a2e"/>
+<text x="360" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#4a3721">09/12</text>
+<text x="331" y="218" text-anchor="middle" font-family="monospace" font-size="11" fill="#2e7d4f">R$ 459,90</text>
+<text x="369" y="242" text-anchor="middle" font-family="monospace" font-size="11" fill="#b03a2e">R$ 312,40</text>
+<rect x="434" y="126" width="34" height="174" fill="#2e7d4f"/>
+<rect x="472" y="270" width="34" height="30" fill="#b03a2e"/>
+<text x="480" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#4a3721">10/12</text>
+<text x="451" y="120" text-anchor="middle" font-family="monospace" font-size="11" fill="#2e7d4f">R$ 1.049,80</text>
+<text x="489" y="264" text-anchor="middle" font-family="monospace" font-size="11" fill="#b03a2e">R$ 185,00</text>
+<rect x="554" y="249" width="34" height="51" fill="#2e7d4f"/>
+<rect x="592" y="264" width="34" height="36" fill="#b03a2e"/>
+<text x="600" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#4a3721">11/12</text>
+<text x="571" y="243" text-anchor="middle" font-family="monospace" font-size="11" fill="#2e7d4f">R$ 311,20</text>
+<text x="609" y="258" text-anchor="middle" font-family="monospace" font-size="11" fill="#b03a2e">R$ 220,00</text>
+<rect x="674" y="72" width="34" height="228" fill="#2e7d4f"/>
+<rect x="712" y="253" width="34" height="47" fill="#b03a2e"/>
+<text x="720" y="322" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#4a3721">12/12</text>
+<text x="691" y="66" text-anchor="middle" font-family="monospace" font-size="11" fill="#2e7d4f">R$ 1.372,60</text>
+<text x="729" y="247" text-anchor="middle" font-family="monospace" font-size="11" fill="#b03a2e">R$ 287,50</text>
+<text x="410" y="345" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#4a3721">Saldo da semana: R$ 1.915,40 · Caixa: R$ 305,90 · A receber: R$ 2.082,00</text>
+</svg>
